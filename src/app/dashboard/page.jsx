@@ -4,7 +4,7 @@ import React from "react";
 const Dashboard = () => {
   return (
     <div>
-      <Title>Dashboard Page</Title>
+      <h3 className="text-center">Dashboard</h3>
     </div>
   );
 };
