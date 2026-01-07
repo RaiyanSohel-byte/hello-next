@@ -2,8 +2,8 @@ import Title from "@/components/Title";
 import React from "react";
 
 const TutorialPage = async ({ params }) => {
-  const { page_no, subject, technology, topic } = await params;
-
+  const { slug } = await params;
+  const [page_no, subject, technology, topic] = slug;
   return (
     <div>
       <Title>{technology} Tutorials</Title>
